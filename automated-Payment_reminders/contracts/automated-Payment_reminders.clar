@@ -188,7 +188,6 @@
     (ok true)
   )
 )
-
 ;; Send payment reminder
 (define-public (send-reminder (invoice-id uint))
   (let (
