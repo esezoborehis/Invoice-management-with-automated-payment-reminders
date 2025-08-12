@@ -110,7 +110,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new invoice
 (define-public (create-invoice (client principal) (amount uint) (description (string-utf8 256)) (due-date uint))
   (let (
