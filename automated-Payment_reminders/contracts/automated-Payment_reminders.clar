@@ -160,7 +160,6 @@
     (ok invoice-id)
   )
 )
-
 ;; Record payment for an invoice
 (define-public (record-payment (invoice-id uint) (payment-hash (buff 32)))
   (let (
