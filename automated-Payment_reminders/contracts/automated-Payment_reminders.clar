@@ -53,7 +53,6 @@
   { reminder-type: uint }
   { days-before-due: uint, days-after-due: uint }
 )
-
 ;; Initialize reminder schedule
 (map-set reminder-schedule { reminder-type: u1 } { days-before-due: u7, days-after-due: u0 })  ;; 7 days before due
 (map-set reminder-schedule { reminder-type: u2 } { days-before-due: u3, days-after-due: u0 })  ;; 3 days before due
