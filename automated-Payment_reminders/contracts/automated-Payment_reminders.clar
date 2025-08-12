@@ -367,7 +367,6 @@
 (define-read-only (get-reminder-fee)
   (var-get reminder-fee)
 )
-
 ;; Utility function to check if reminders are due
 (define-read-only (check-reminders-due (invoice-ids (list 50 uint)))
   (map check-single-reminder-due invoice-ids)
