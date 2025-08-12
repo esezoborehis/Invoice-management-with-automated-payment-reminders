@@ -1,0 +1,19 @@
+[project]
+name = 'automated-Payment_reminders'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.automated-Payment_reminders]
+path = 'contracts/automated-Payment_reminders.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
