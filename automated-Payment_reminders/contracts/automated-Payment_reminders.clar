@@ -238,7 +238,6 @@
     )
   )
 )
-
 ;; Batch process reminders (automated function)
 (define-public (process-automated-reminders (invoice-ids (list 20 uint)))
   (let (
